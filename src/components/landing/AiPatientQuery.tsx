@@ -29,7 +29,7 @@ export default function AiPatientQuery() {
       toast({
         variant: 'destructive',
         title: 'Error',
-        description: 'Failed to get an answer. Please try again later.',
+        description: 'Gagal mendapatkan jawaban. Silakan coba lagi nanti.',
       });
     } finally {
       setIsLoading(false);
@@ -41,10 +41,10 @@ export default function AiPatientQuery() {
       <div className="container mx-auto px-4 md:px-6">
         <div className="mx-auto max-w-3xl text-center">
           <h2 className="text-3xl font-bold tracking-tighter sm:text-4xl md:text-5xl text-primary">
-            Have a Question?
+            Punya Pertanyaan?
           </h2>
           <p className="mt-4 text-muted-foreground md:text-xl">
-            Use our AI-powered assistant to get instant answers to common questions about our hospital.
+            Gunakan asisten bertenaga AI kami untuk mendapatkan jawaban instan atas pertanyaan umum tentang rumah sakit kami.
           </p>
         </div>
 
@@ -53,24 +53,24 @@ export default function AiPatientQuery() {
             <CardHeader>
               <CardTitle className="flex items-center gap-2">
                 <Sparkles className="h-5 w-5 text-primary" />
-                HealthReach Assistant
+                Asisten HealthReach
               </CardTitle>
               <CardDescription>
-                Type your question below, e.g., "What are the visiting hours?"
+                Ketik pertanyaan Anda di bawah, mis., "Jam berapa jam berkunjung?"
               </CardDescription>
             </CardHeader>
             <CardContent>
               <form onSubmit={handleSubmit} className="flex gap-2">
                 <Input
                   type="text"
-                  placeholder="Ask your question..."
+                  placeholder="Ajukan pertanyaan Anda..."
                   value={query}
                   onChange={(e) => setQuery(e.target.value)}
                   disabled={isLoading}
                   className="flex-1"
                 />
                 <Button type="submit" disabled={isLoading}>
-                  {isLoading ? <Loader2 className="h-4 w-4 animate-spin" /> : 'Ask'}
+                  {isLoading ? <Loader2 className="h-4 w-4 animate-spin" /> : 'Tanya'}
                 </Button>
               </form>
 

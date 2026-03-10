@@ -4,33 +4,33 @@ import { Stethoscope, HeartPulse, Bone, Microscope, Baby, Activity } from 'lucid
 const services = [
   {
     icon: Stethoscope,
-    title: 'Medical Health Check Up',
-    description: 'Comprehensive health screenings for preventive care and early diagnosis.',
+    title: 'Pemeriksaan Kesehatan Medis',
+    description: 'Pemeriksaan kesehatan komprehensif untuk perawatan preventif dan diagnosis dini.',
   },
   {
     icon: HeartPulse,
-    title: 'Electrophysiology',
-    description: 'Advanced diagnosis and treatment of heart rhythm disorders.',
+    title: 'Elektrofisiologi',
+    description: 'Diagnosis dan pengobatan lanjutan untuk gangguan irama jantung.',
   },
   {
     icon: Bone,
-    title: 'Orthopedic Care',
-    description: 'Specialized treatment for bone, joint, and muscle conditions.',
+    title: 'Perawatan Ortopedi',
+    description: 'Perawatan khusus untuk kondisi tulang, sendi, dan otot.',
   },
     {
     icon: Microscope,
-    title: 'Lab Services',
-    description: 'State-of-the-art laboratory for accurate and fast test results.',
+    title: 'Layanan Laboratorium',
+    description: 'Laboratorium canggih untuk hasil tes yang akurat dan cepat.',
   },
   {
     icon: Baby,
-    title: 'Maternity Care',
-    description: 'Compassionate care for mothers and newborns through all stages of pregnancy.',
+    title: 'Perawatan Bersalin',
+    description: 'Perawatan penuh kasih untuk ibu dan bayi baru lahir di semua tahap kehamilan.',
   },
   {
     icon: Activity,
-    title: 'Rehabilitation',
-    description: 'Personalized therapy programs to help you regain function and mobility.',
+    title: 'Rehabilitasi',
+    description: 'Program terapi yang dipersonalisasi untuk membantu Anda mendapatkan kembali fungsi dan mobilitas.',
   },
 ];
 
@@ -41,10 +41,10 @@ const Services = () => {
         <div className="flex flex-col items-center justify-center space-y-4 text-center">
           <div className="space-y-2">
             <h2 className="text-3xl font-bold tracking-tighter sm:text-5xl text-primary">
-              Our Core Services
+              Layanan Inti Kami
             </h2>
             <p className="max-w-[900px] text-muted-foreground md:text-xl/relaxed lg:text-base/relaxed xl:text-xl/relaxed">
-              We offer a wide range of specialized medical services, delivered with expertise and compassion.
+              Kami menawarkan berbagai layanan medis khusus, yang diberikan dengan keahlian dan kasih sayang.
             </p>
           </div>
         </div>

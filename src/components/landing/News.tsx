@@ -8,21 +8,21 @@ import { ArrowRight } from 'lucide-react';
 const newsItems = [
   {
     id: 'news-1',
-    title: 'HealthReach Introduces New Robotic Surgery System',
-    date: 'October 26, 2023',
-    category: 'Technology',
+    title: 'HealthReach Memperkenalkan Sistem Bedah Robotik Baru',
+    date: '26 Oktober 2023',
+    category: 'Teknologi',
   },
   {
     id: 'news-2',
-    title: 'Community Health Fair: A Great Success',
-    date: 'October 22, 2023',
-    category: 'Community',
+    title: 'Pameran Kesehatan Komunitas: Sukses Besar',
+    date: '22 Oktober 2023',
+    category: 'Komunitas',
   },
   {
     id: 'news-3',
-    title: 'Dr. Chen Publishes Groundbreaking Neurology Study',
-    date: 'October 18, 2023',
-    category: 'Research',
+    title: 'Dr. Chen Menerbitkan Studi Neurologi Terobosan',
+    date: '18 Oktober 2023',
+    category: 'Penelitian',
   },
 ];
 
@@ -33,10 +33,10 @@ const News = () => {
         <div className="flex flex-col items-center justify-center space-y-4 text-center">
           <div className="space-y-2">
             <h2 className="text-3xl font-bold tracking-tighter sm:text-5xl text-primary">
-              Latest News & Updates
+              Berita & Pembaruan Terbaru
             </h2>
             <p className="max-w-[900px] text-muted-foreground md:text-xl/relaxed lg:text-base/relaxed xl:text-xl/relaxed">
-              Stay informed with the latest happenings, research, and health tips from HealthReach.
+              Tetap terinformasi dengan kejadian terbaru, penelitian, dan tips kesehatan dari HealthReach.
             </p>
           </div>
         </div>
@@ -66,7 +66,7 @@ const News = () => {
                 </CardHeader>
                 <CardContent>
                   <Link href="#" className="text-sm font-semibold text-primary flex items-center gap-1 group-hover:underline">
-                    Read More <ArrowRight className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1" />
+                    Baca Selengkapnya <ArrowRight className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1" />
                   </Link>
                 </CardContent>
               </Card>

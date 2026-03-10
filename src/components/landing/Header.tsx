@@ -8,12 +8,12 @@ import { Sheet, SheetContent, SheetTrigger } from '@/components/ui/sheet';
 import { HealthReachLogo } from '@/components/icons';
 
 const navItems = [
-  { name: 'Home', href: '#' },
-  { name: 'About', href: '#about' },
-  { name: 'Services', href: '#services' },
-  { name: 'Doctors', href: '#doctors' },
-  { name: 'News', href: '#news' },
-  { name: 'Contact', href: '#contact' },
+  { name: 'Beranda', href: '#' },
+  { name: 'Tentang Kami', href: '#about' },
+  { name: 'Layanan', href: '#services' },
+  { name: 'Dokter', href: '#doctors' },
+  { name: 'Berita', href: '#news' },
+  { name: 'Kontak', href: '#contact' },
 ];
 
 const Header = () => {
@@ -38,14 +38,14 @@ const Header = () => {
           ))}
         </nav>
         <div className="hidden md:block">
-          <Button>Book an Appointment</Button>
+          <Button>Buat Janji Temu</Button>
         </div>
         <div className="md:hidden">
           <Sheet open={isSheetOpen} onOpenChange={setSheetOpen}>
             <SheetTrigger asChild>
               <Button variant="outline" size="icon">
                 <Menu className="h-6 w-6" />
-                <span className="sr-only">Toggle navigation menu</span>
+                <span className="sr-only">Buka menu navigasi</span>
               </Button>
             </SheetTrigger>
             <SheetContent side="right">
@@ -67,7 +67,7 @@ const Header = () => {
                   ))}
                 </nav>
                 <div className="px-4">
-                  <Button className="w-full">Book an Appointment</Button>
+                  <Button className="w-full">Buat Janji Temu</Button>
                 </div>
               </div>
             </SheetContent>

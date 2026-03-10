@@ -20,14 +20,14 @@ const Hero = () => {
       <div className="absolute inset-0 bg-gradient-to-t from-black/70 to-black/30" />
       <div className="relative z-10 container mx-auto px-4 md:px-6 text-center space-y-6">
         <h1 className="text-4xl font-bold tracking-tighter sm:text-5xl md:text-6xl lg:text-7xl">
-          Your Health, Our Commitment
+          Kesehatan Anda, Komitmen Kami
         </h1>
         <p className="max-w-[700px] mx-auto text-lg md:text-xl text-gray-200">
-          Experience world-class healthcare with a compassionate touch. We are here for you and your family, every step of the way.
+          Rasakan layanan kesehatan kelas dunia dengan sentuhan penuh kasih. Kami ada untuk Anda dan keluarga, di setiap langkah.
         </p>
         <div>
           <Button size="lg" className="h-12 px-8 text-base">
-            Book an Appointment
+            Buat Janji Temu
           </Button>
         </div>
       </div>

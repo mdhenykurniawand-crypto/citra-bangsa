@@ -5,26 +5,26 @@ import { FileText, CalendarDays, HelpCircle, LogIn } from 'lucide-react';
 const resources = [
   {
     icon: FileText,
-    title: 'Tariff Information',
-    description: 'View our pricing and packages.',
+    title: 'Informasi Tarif',
+    description: 'Lihat harga dan paket kami.',
     href: '#',
   },
   {
     icon: CalendarDays,
-    title: 'Doctor Schedules',
-    description: 'Find out when your doctor is available.',
+    title: 'Jadwal Dokter',
+    description: 'Cari tahu kapan dokter Anda tersedia.',
     href: '#',
   },
   {
     icon: HelpCircle,
-    title: 'Frequently Asked Questions',
-    description: 'Get answers to common questions.',
+    title: 'Pertanyaan Umum',
+    description: 'Dapatkan jawaban untuk pertanyaan umum.',
     href: '#',
   },
   {
     icon: LogIn,
-    title: 'Admission Steps',
-    description: 'Your guide to a smooth admission.',
+    title: 'Langkah Pendaftaran',
+    description: 'Panduan Anda untuk pendaftaran yang lancar.',
     href: '#',
   },
 ];
@@ -36,10 +36,10 @@ const PatientResources = () => {
         <div className="flex flex-col items-center justify-center space-y-4 text-center">
           <div className="space-y-2">
             <h2 className="text-3xl font-bold tracking-tighter sm:text-5xl text-primary">
-              Patient Resources
+              Sumber Daya Pasien
             </h2>
             <p className="max-w-[900px] text-muted-foreground md:text-xl/relaxed lg:text-base/relaxed xl:text-xl/relaxed">
-              Quick access to essential information and services to make your visit easier.
+              Akses cepat ke informasi dan layanan penting untuk mempermudah kunjungan Anda.
             </p>
           </div>
         </div>

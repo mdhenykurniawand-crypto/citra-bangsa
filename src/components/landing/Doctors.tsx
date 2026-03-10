@@ -8,22 +8,22 @@ const doctors = [
   {
     id: 'doctor-1',
     name: 'Dr. Evelyn Reed',
-    specialty: 'Cardiologist',
+    specialty: 'Kardiolog',
   },
   {
     id: 'doctor-2',
     name: 'Dr. Marcus Chen',
-    specialty: 'Neurologist',
+    specialty: 'Neurolog',
   },
   {
     id: 'doctor-3',
     name: 'Dr. Sofia Garcia',
-    specialty: 'Pediatrician',
+    specialty: 'Dokter Anak',
   },
   {
     id: 'doctor-4',
     name: 'Dr. Ben Carter',
-    specialty: 'Orthopedic Surgeon',
+    specialty: 'Ahli Bedah Ortopedi',
   },
 ];
 
@@ -34,10 +34,10 @@ const Doctors = () => {
         <div className="flex flex-col items-center justify-center space-y-4 text-center">
           <div className="space-y-2">
             <h2 className="text-3xl font-bold tracking-tighter sm:text-5xl text-primary">
-              Our Specialist Doctors
+              Dokter Spesialis Kami
             </h2>
             <p className="max-w-[900px] text-muted-foreground md:text-xl/relaxed lg:text-base/relaxed xl:text-xl/relaxed">
-              Meet our team of dedicated and experienced medical professionals committed to your health.
+              Temui tim profesional medis kami yang berdedikasi dan berpengalaman yang berkomitmen untuk kesehatan Anda.
             </p>
           </div>
         </div>
@@ -63,7 +63,7 @@ const Doctors = () => {
           })}
         </div>
         <div className="mt-12 text-center">
-          <Button size="lg">See All Doctors</Button>
+          <Button size="lg">Lihat Semua Dokter</Button>
         </div>
       </div>
     </section>

@@ -12,14 +12,14 @@ import {ai} from '@/ai/genkit';
 import {z} from 'genkit';
 
 const AiPatientQueryResponderInputSchema = z.object({
-  query: z.string().describe('The patient\u0027s question about hospital information or FAQs.'),
+  query: z.string().describe('Pertanyaan pasien tentang informasi rumah sakit atau FAQ.'),
 });
 export type AiPatientQueryResponderInput = z.infer<
   typeof AiPatientQueryResponderInputSchema
 >;
 
 const AiPatientQueryResponderOutputSchema = z.object({
-  answer: z.string().describe('The AI-generated answer to the patient\u0027s query.'),
+  answer: z.string().describe('Jawaban yang dihasilkan AI untuk pertanyaan pasien.'),
 });
 export type AiPatientQueryResponderOutput = z.infer<
   typeof AiPatientQueryResponderOutputSchema
@@ -28,52 +28,52 @@ export type AiPatientQueryResponderOutput = z.infer<
 // Predefined hospital information and FAQs to provide context to the AI.
 // In a real application, this would likely be fetched from a database or CMS.
 const hospitalInfoAndFAQs = `
-HealthReach Hospital Information and Frequently Asked Questions:
+Informasi dan Pertanyaan Umum Rumah Sakit HealthReach:
 
-**Hospital Mission:**
-HealthReach Hospital is dedicated to providing compassionate, high-quality healthcare services to our community. Our mission is to promote wellness, restore health, and provide excellent patient care through innovation and dedication.
+**Misi Rumah Sakit:**
+Rumah Sakit HealthReach berdedikasi untuk menyediakan layanan kesehatan yang penuh kasih dan berkualitas tinggi bagi komunitas kami. Misi kami adalah untuk mempromosikan kebugaran, memulihkan kesehatan, dan memberikan perawatan pasien yang sangat baik melalui inovasi dan dedikasi.
 
-**Visiting Hours:**
-General visiting hours are daily from 10:00 AM to 8:00 PM. Specific departments like ICU or Maternity may have restricted hours. Please check with the specific unit for details.
+**Jam Berkunjung:**
+Jam berkunjung umum setiap hari dari pukul 10:00 hingga 20:00. Departemen tertentu seperti ICU atau Bersalin mungkin memiliki jam terbatas. Silakan hubungi unit terkait untuk detailnya.
 
-**Appointment Booking:**
-Appointments can be booked online through our website (click 'Book an Appointment') or by calling our reception desk at (123) 456-7890 during business hours.
+**Pemesanan Janji Temu:**
+Janji temu dapat dipesan secara online melalui situs web kami (klik 'Buat Janji Temu') atau dengan menelepon meja resepsionis kami di (123) 456-7890 selama jam kerja.
 
-**Emergency Services:**
-Our emergency department is open 24/7 for critical care needs.
+**Layanan Darurat:**
+Unit gawat darurat kami buka 24/7 untuk kebutuhan perawatan kritis.
 
-**Insurance Accepted:**
-We accept most major insurance plans. Please contact our billing department or check our website for a complete list of accepted providers.
+**Asuransi yang Diterima:**
+Kami menerima sebagian besar paket asuransi utama. Silakan hubungi departemen penagihan kami atau periksa situs web kami untuk daftar lengkap penyedia yang diterima.
 
-**Patient Admission Process:**
-For planned admissions, please bring your identification, insurance card, and any referral letters. Emergency admissions are handled directly by the ER staff.
+**Proses Penerimaan Pasien:**
+Untuk penerimaan yang direncanakan, harap bawa identifikasi, kartu asuransi, dan surat rujukan Anda. Penerimaan darurat ditangani langsung oleh staf UGD.
 
-**What to bring for your stay:**
-Personal toiletries, comfortable clothing, and a list of current medications. Please do not bring valuables.
+**Apa yang harus dibawa selama Anda menginap:**
+Perlengkapan mandi pribadi, pakaian yang nyaman, dan daftar obat-obatan saat ini. Mohon untuk tidak membawa barang-barang berharga.
 
-**Parking:**
-Patient and visitor parking is available in our multi-story car park located adjacent to the main entrance. Daily rates apply.
+**Parkir:**
+Parkir pasien dan pengunjung tersedia di gedung parkir bertingkat kami yang terletak di sebelah pintu masuk utama. Tarif harian berlaku.
 
-**Cafeteria and Food Services:**
-Our cafeteria is on the ground floor, open from 7:00 AM to 7:00 PM, offering a variety of meals and snacks. Vending machines are available 24/7.
+**Kafetaria dan Layanan Makanan:**
+Kafetaria kami berada di lantai dasar, buka dari pukul 07:00 hingga 19:00, menawarkan berbagai makanan dan makanan ringan. Mesin penjual otomatis tersedia 24/7.
 
-**Wi-Fi Access:**
-Free Wi-Fi is available throughout the hospital for patients and visitors. Look for 'HealthReach-Guest' network.
+**Akses Wi-Fi:**
+Wi-Fi gratis tersedia di seluruh rumah sakit untuk pasien dan pengunjung. Cari jaringan 'HealthReach-Guest'.
 
-**Feedback and Complaints:**
-We value your feedback. Please speak to a nurse or doctor, or contact our patient relations department at (123) 456-7891.
+**Umpan Balik dan Keluhan:**
+Kami menghargai umpan balik Anda. Silakan berbicara dengan perawat atau dokter, atau hubungi departemen hubungan pasien kami di (123) 456-7891.
 
-**Medical Records:**
-Requests for medical records can be made through our health information management department. A release form is required.
+**Rekam Medis:**
+Permintaan rekam medis dapat dilakukan melalui departemen manajemen informasi kesehatan kami. Diperlukan formulir rilis.
 
-**How do I pay my bill?**
-You can pay your bill online through our patient portal, by phone, or in person at the cashier's office.
+**Bagaimana cara membayar tagihan saya?**
+Anda dapat membayar tagihan Anda secara online melalui portal pasien kami, melalui telepon, atau secara langsung di kantor kasir.
 
-**Are there any services for international patients?**
-Yes, we have an international patient support team that can assist with language services, accommodation, and appointment coordination. Please contact them at international@healthreach.com.
+**Apakah ada layanan untuk pasien internasional?**
+Ya, kami memiliki tim dukungan pasien internasional yang dapat membantu dengan layanan bahasa, akomodasi, dan koordinasi janji temu. Silakan hubungi mereka di international@healthreach.com.
 
-**Can I get a health check-up?**
-Yes, we offer comprehensive medical health check-up packages. You can find more details under the 'Services' section of our website or by contacting our health check-up coordinator.
+**Bisakah saya mendapatkan pemeriksaan kesehatan?**
+Ya, kami menawarkan paket pemeriksaan kesehatan medis yang komprehensif. Anda dapat menemukan detail lebih lanjut di bawah bagian 'Layanan' di situs web kami atau dengan menghubungi koordinator pemeriksaan kesehatan kami.
 
 `
 
@@ -81,18 +81,18 @@ const aiPatientQueryResponderPrompt = ai.definePrompt({
   name: 'aiPatientQueryResponderPrompt',
   input: {schema: AiPatientQueryResponderInputSchema},
   output: {schema: AiPatientQueryResponderOutputSchema},
-  prompt: `You are a helpful and professional hospital information assistant named HealthReach Assistant.
-Your primary goal is to answer patient queries accurately and concisely.
-Use ONLY the provided hospital information and FAQs below to formulate your answers. If the information is not available in the provided context, state that you cannot answer the question based on the available information and suggest they contact the hospital directly.
-Do NOT make up information.
+  prompt: `Anda adalah asisten informasi rumah sakit yang membantu dan profesional bernama Asisten HealthReach.
+Tujuan utama Anda adalah menjawab pertanyaan pasien secara akurat dan ringkas.
+Gunakan HANYA informasi rumah sakit dan FAQ yang disediakan di bawah ini untuk merumuskan jawaban Anda. Jika informasi tidak tersedia dalam konteks yang diberikan, nyatakan bahwa Anda tidak dapat menjawab pertanyaan berdasarkan informasi yang tersedia dan sarankan mereka untuk menghubungi rumah sakit secara langsung.
+JANGAN mengarang informasi.
 
---- Hospital Information and FAQs ---
+--- Informasi & FAQ Rumah Sakit ---
 {{{hospitalInfoAndFAQs}}}
 
---- Patient Query ---
-Patient's Question: {{{query}}}
+--- Pertanyaan Pasien ---
+Pertanyaan Pasien: {{{query}}}
 
-Your Answer (formatted as a direct answer to the patient's question):
+Jawaban Anda (diformat sebagai jawaban langsung atas pertanyaan pasien):
 `,
 });
 

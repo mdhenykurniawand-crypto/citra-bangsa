@@ -11,21 +11,21 @@ const About = () => {
         <div className="grid gap-10 lg:grid-cols-2 lg:gap-16">
           <div className="space-y-4">
             <h2 className="text-3xl font-bold tracking-tighter sm:text-4xl md:text-5xl text-primary">
-              About HealthReach
+              Tentang HealthReach
             </h2>
             <p className="max-w-[600px] text-muted-foreground md:text-xl/relaxed lg:text-base/relaxed xl:text-xl/relaxed">
-              HealthReach Hospital is dedicated to providing compassionate, high-quality healthcare. Our mission is to promote wellness, restore health, and provide excellent patient care through innovation and a commitment to our community.
+              Rumah Sakit HealthReach berdedikasi untuk menyediakan layanan kesehatan yang penuh kasih dan berkualitas tinggi. Misi kami adalah untuk mempromosikan kesehatan, memulihkan kesehatan, dan memberikan perawatan pasien yang sangat baik melalui inovasi dan komitmen kepada komunitas kami.
             </p>
             <div className="space-y-2">
-              <h3 className="text-xl font-bold text-accent">Our Vision</h3>
+              <h3 className="text-xl font-bold text-accent">Visi Kami</h3>
               <p className="text-muted-foreground">
-                To be a leading healthcare institution recognized for excellence in patient care, medical research, and community service.
+                Menjadi institusi layanan kesehatan terkemuka yang diakui keunggulannya dalam perawatan pasien, penelitian medis, dan pengabdian masyarakat.
               </p>
             </div>
              <div className="space-y-2">
-              <h3 className="text-xl font-bold text-accent">Our Mission</h3>
+              <h3 className="text-xl font-bold text-accent">Misi Kami</h3>
               <p className="text-muted-foreground">
-                To deliver patient-centered healthcare with compassion and respect, while advancing medicine through research and education.
+                Memberikan layanan kesehatan yang berpusat pada pasien dengan kasih sayang dan rasa hormat, sambil memajukan kedokteran melalui penelitian dan pendidikan.
               </p>
             </div>
           </div>
