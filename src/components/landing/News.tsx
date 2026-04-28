@@ -8,35 +8,35 @@ import { ArrowRight } from 'lucide-react';
 const newsItems = [
   {
     id: 'news-1',
-    title: 'HealthReach Memperkenalkan Sistem Bedah Robotik Baru',
+    title: 'Siswa Cita Bangsa Raih Medali Emas di Olimpiade Sains Nasional',
     date: '26 Oktober 2023',
-    category: 'Teknologi',
+    category: 'Prestasi',
   },
   {
     id: 'news-2',
-    title: 'Pameran Kesehatan Komunitas: Sukses Besar',
+    title: 'Pentas Seni Tahunan Berlangsung Meriah dan Penuh Kreativitas',
     date: '22 Oktober 2023',
-    category: 'Komunitas',
+    category: 'Acara',
   },
   {
     id: 'news-3',
-    title: 'Dr. Chen Menerbitkan Studi Neurologi Terobosan',
+    title: 'Program Bakti Sosial: Menumbuhkan Empati dan Kepedulian Siswa',
     date: '18 Oktober 2023',
-    category: 'Penelitian',
+    category: 'Komunitas',
   },
 ];
 
 const News = () => {
   return (
-    <section id="news" className="w-full py-12 md:py-24 lg:py-32">
+    <section id="berita" className="w-full py-12 md:py-24 lg:py-32">
       <div className="container mx-auto px-4 md:px-6">
         <div className="flex flex-col items-center justify-center space-y-4 text-center">
           <div className="space-y-2">
             <h2 className="text-3xl font-bold tracking-tighter sm:text-5xl text-primary">
-              Berita & Pembaruan Terbaru
+              Berita Terbaru
             </h2>
             <p className="max-w-[900px] text-muted-foreground md:text-xl/relaxed lg:text-base/relaxed xl:text-xl/relaxed">
-              Tetap terinformasi dengan kejadian terbaru, penelitian, dan tips kesehatan dari HealthReach.
+              Ikuti perkembangan, prestasi, dan kegiatan terbaru dari komunitas Sekolah Cita Bangsa.
             </p>
           </div>
         </div>
@@ -46,7 +46,7 @@ const News = () => {
             return (
               <Card key={item.id} className="overflow-hidden group">
                 {newsImage && (
-                  <div className="overflow-hidden">
+                  <div className="overflow-hidden rounded-t-lg">
                     <Image
                       src={newsImage.imageUrl}
                       alt={item.title}

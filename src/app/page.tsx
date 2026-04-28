@@ -1,13 +1,12 @@
-import About from '@/components/landing/About';
-import AiPatientQuery from '@/components/landing/AiPatientQuery';
-import Doctors from '@/components/landing/Doctors';
+import Welcome from '@/components/landing/About';
+import Teachers from '@/components/landing/Doctors';
 import Footer from '@/components/landing/Footer';
 import Header from '@/components/landing/Header';
 import Hero from '@/components/landing/Hero';
 import News from '@/components/landing/News';
-import Newsletter from '@/components/landing/Newsletter';
-import PatientResources from '@/components/landing/PatientResources';
-import Services from '@/components/landing/Services';
+import Contact from '@/components/landing/Newsletter';
+import Facilities from '@/components/landing/PatientResources';
+import Programs from '@/components/landing/Services';
 
 export default function Home() {
   return (
@@ -15,13 +14,12 @@ export default function Home() {
       <Header />
       <main className="flex-1">
         <Hero />
-        <About />
-        <Services />
-        <Doctors />
+        <Welcome />
+        <Programs />
+        <Facilities />
         <News />
-        <PatientResources />
-        <AiPatientQuery />
-        <Newsletter />
+        <Teachers />
+        <Contact />
       </main>
       <Footer />
     </div>

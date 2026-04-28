@@ -1,6 +1,6 @@
 import Link from 'next/link';
 import { Facebook, Instagram, Linkedin, Twitter, Mail, Phone } from 'lucide-react';
-import { HealthReachLogo } from '@/components/icons';
+import { SchoolLogo } from '@/components/icons';
 
 const Footer = () => {
   return (
@@ -9,11 +9,11 @@ const Footer = () => {
         <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
           <div className="space-y-4">
             <Link href="/" className="flex items-center space-x-2">
-              <HealthReachLogo className="h-8 w-8 text-primary" />
-              <span className="text-2xl font-bold">HealthReach</span>
+              <SchoolLogo className="h-8 w-8 text-primary" />
+              <span className="text-2xl font-bold">Sekolah Cita Bangsa</span>
             </Link>
             <p className="text-sm">
-              Menyediakan layanan kesehatan berkualitas tinggi dengan penuh kasih untuk komunitas yang lebih sehat.
+              Membentuk generasi cerdas, kreatif, dan berakhlak mulia.
             </p>
             <div className="flex space-x-4">
               <Link href="#" className="text-secondary-foreground hover:text-primary transition-colors"><Facebook className="h-5 w-5" /></Link>
@@ -26,42 +26,42 @@ const Footer = () => {
           <div>
             <h3 className="text-lg font-semibold mb-4">Tautan Cepat</h3>
             <ul className="space-y-2">
-              <li><Link href="#about" className="text-sm hover:text-primary transition-colors">Tentang Kami</Link></li>
-              <li><Link href="#services" className="text-sm hover:text-primary transition-colors">Layanan</Link></li>
-              <li><Link href="#doctors" className="text-sm hover:text-primary transition-colors">Dokter</Link></li>
-              <li><Link href="#news" className="text-sm hover:text-primary transition-colors">Berita</Link></li>
-              <li><Link href="#contact" className="text-sm hover:text-primary transition-colors">Kontak</Link></li>
+              <li><Link href="#profil" className="text-sm hover:text-primary transition-colors">Profil Sekolah</Link></li>
+              <li><Link href="#program" className="text-sm hover:text-primary transition-colors">Program</Link></li>
+              <li><Link href="#guru" className="text-sm hover:text-primary transition-colors">Guru</Link></li>
+              <li><Link href="#berita" className="text-sm hover:text-primary transition-colors">Berita</Link></li>
+              <li><Link href="#kontak" className="text-sm hover:text-primary transition-colors">Kontak</Link></li>
             </ul>
           </div>
 
           <div>
-            <h3 className="text-lg font-semibold mb-4">Alat Pasien</h3>
+            <h3 className="text-lg font-semibold mb-4">Akademik</h3>
             <ul className="space-y-2">
-              <li><Link href="#" className="text-sm hover:text-primary transition-colors">Buat Janji Temu</Link></li>
-              <li><Link href="#" className="text-sm hover:text-primary transition-colors">Cari Dokter</Link></li>
-              <li><Link href="#" className="text-sm hover:text-primary transition-colors">Portal Pasien</Link></li>
-              <li><Link href="#" className="text-sm hover:text-primary transition-colors">Bayar Tagihan</Link></li>
+              <li><Link href="#" className="text-sm hover:text-primary transition-colors">Pendaftaran Siswa</Link></li>
+              <li><Link href="#" className="text-sm hover:text-primary transition-colors">Kalender Akademik</Link></li>
+              <li><Link href="#" className="text-sm hover:text-primary transition-colors">Portal Siswa</Link></li>
+              <li><Link href="#" className="text-sm hover:text-primary transition-colors">Kurikulum</Link></li>
             </ul>
           </div>
 
           <div>
             <h3 className="text-lg font-semibold mb-4">Hubungi Kami</h3>
             <address className="not-italic space-y-2 text-sm">
-              <p>123 Health St, Medcity, MC 45678</p>
+              <p>Jl. Pendidikan No. 123, Jakarta, 12345</p>
               <p className="flex items-center gap-2">
                 <Phone className="h-4 w-4" />
-                <a href="tel:+1234567890" className="hover:text-primary transition-colors">(123) 456-7890</a>
+                <a href="tel:+62215551234" className="hover:text-primary transition-colors">(021) 555-1234</a>
               </p>
               <p className="flex items-center gap-2">
                 <Mail className="h-4 w-4" />
-                <a href="mailto:contact@healthreach.com" className="hover:text-primary transition-colors">contact@healthreach.com</a>
+                <a href="mailto:info@citabangsa.sch.id" className="hover:text-primary transition-colors">info@citabangsa.sch.id</a>
               </p>
             </address>
           </div>
         </div>
 
         <div className="mt-8 border-t border-border pt-6 text-center text-sm">
-          <p>&copy; {new Date().getFullYear()} HealthReach. Hak cipta dilindungi undang-undang.</p>
+          <p>&copy; {new Date().getFullYear()} Sekolah Cita Bangsa. Hak cipta dilindungi undang-undang.</p>
         </div>
       </div>
     </footer>

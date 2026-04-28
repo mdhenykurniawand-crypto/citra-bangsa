@@ -1,64 +1,64 @@
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
-import { Stethoscope, HeartPulse, Bone, Microscope, Baby, Activity } from 'lucide-react';
+import { FlaskConical, Palette, Languages, Dumbbell, Code, Users } from 'lucide-react';
 
-const services = [
+const programs = [
   {
-    icon: Stethoscope,
-    title: 'Pemeriksaan Kesehatan Medis',
-    description: 'Pemeriksaan kesehatan komprehensif untuk perawatan preventif dan diagnosis dini.',
+    icon: FlaskConical,
+    title: 'Akademik & Sains',
+    description: 'Kurikulum mendalam berbasis sains, teknologi, teknik, dan matematika (STEM).',
   },
   {
-    icon: HeartPulse,
-    title: 'Elektrofisiologi',
-    description: 'Diagnosis dan pengobatan lanjutan untuk gangguan irama jantung.',
+    icon: Palette,
+    title: 'Seni & Kreativitas',
+    description: 'Mengembangkan bakat dalam seni musik, rupa, dan pertunjukan.',
   },
   {
-    icon: Bone,
-    title: 'Perawatan Ortopedi',
-    description: 'Perawatan khusus untuk kondisi tulang, sendi, dan otot.',
+    icon: Languages,
+    title: 'Bahasa & Sastra',
+    description: 'Menguasai bahasa Indonesia, Inggris, dan bahasa asing lainnya.',
   },
     {
-    icon: Microscope,
-    title: 'Layanan Laboratorium',
-    description: 'Laboratorium canggih untuk hasil tes yang akurat dan cepat.',
+    icon: Dumbbell,
+    title: 'Olahraga & Kesehatan',
+    description: 'Membentuk fisik yang kuat dan menanamkan nilai-nilai sportivitas.',
   },
   {
-    icon: Baby,
-    title: 'Perawatan Bersalin',
-    description: 'Perawatan penuh kasih untuk ibu dan bayi baru lahir di semua tahap kehamilan.',
+    icon: Code,
+    title: 'Teknologi & Informasi',
+    description: 'Mempersiapkan siswa untuk era digital dengan keahlian koding dan literasi TI.',
   },
   {
-    icon: Activity,
-    title: 'Rehabilitasi',
-    description: 'Program terapi yang dipersonalisasi untuk membantu Anda mendapatkan kembali fungsi dan mobilitas.',
+    icon: Users,
+    title: 'Pengembangan Karakter',
+    description: 'Program kepemimpinan dan kegiatan sosial untuk membentuk pribadi yang utuh.',
   },
 ];
 
-const Services = () => {
+const Programs = () => {
   return (
-    <section id="services" className="w-full py-12 md:py-24 lg:py-32">
+    <section id="program" className="w-full py-12 md:py-24 lg:py-32">
       <div className="container mx-auto px-4 md:px-6">
         <div className="flex flex-col items-center justify-center space-y-4 text-center">
           <div className="space-y-2">
             <h2 className="text-3xl font-bold tracking-tighter sm:text-5xl text-primary">
-              Layanan Inti Kami
+              Program Unggulan Kami
             </h2>
             <p className="max-w-[900px] text-muted-foreground md:text-xl/relaxed lg:text-base/relaxed xl:text-xl/relaxed">
-              Kami menawarkan berbagai layanan medis khusus, yang diberikan dengan keahlian dan kasih sayang.
+              Kami menawarkan berbagai program pendidikan yang dirancang untuk pengembangan siswa secara holistik.
             </p>
           </div>
         </div>
         <div className="mx-auto grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3 mt-12">
-          {services.map((service) => (
-            <Card key={service.title} className="flex flex-col items-center text-center p-6 transition-shadow duration-300 hover:shadow-lg">
+          {programs.map((program) => (
+            <Card key={program.title} className="flex flex-col items-center text-center p-6 transition-shadow duration-300 hover:shadow-lg">
                 <CardHeader className="p-0">
                     <div className="bg-primary/10 rounded-full p-4 mb-4">
-                        <service.icon className="h-8 w-8 text-primary" />
+                        <program.icon className="h-8 w-8 text-primary" />
                     </div>
-                    <CardTitle>{service.title}</CardTitle>
+                    <CardTitle>{program.title}</CardTitle>
                 </CardHeader>
                 <CardContent className="p-0 mt-2">
-                    <p className="text-sm text-muted-foreground">{service.description}</p>
+                    <p className="text-sm text-muted-foreground">{program.description}</p>
                 </CardContent>
             </Card>
           ))}
@@ -68,4 +68,4 @@ const Services = () => {
   );
 };
 
-export default Services;
+export default Programs;

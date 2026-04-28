@@ -1,58 +1,58 @@
 {
   "placeholderImages": [
     {
-      "id": "hero-background",
-      "description": "A bright and modern hospital lobby",
-      "imageUrl": "https://images.unsplash.com/photo-1565262353342-6e919eab5b58?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxob3NwaXRhbCUyMGxvYmJ5fGVufDB8fHx8MTc3MjQxOTIyOXww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "hospital lobby"
+      "id": "hero-school",
+      "description": "Gedung sekolah yang modern dan cerah",
+      "imageUrl": "https://images.unsplash.com/photo-1580582932707-520aed937b7b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxzY2hvb2wlMjBidWlsZGluZ3xlbnwwfHx8fDE3NzI1MjE0Mjd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "school building"
     },
     {
-      "id": "about-us",
-      "description": "A team of medical professionals collaborating",
-      "imageUrl": "https://images.unsplash.com/photo-1587557983735-f05198060b52?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxtZWRpY2FsJTIwdGVhbXxlbnwwfHx8fDE3NzI1MTg3MTR8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "medical team"
+      "id": "headmaster",
+      "description": "Potret seorang kepala sekolah wanita profesional",
+      "imageUrl": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxmZW1hbGUlMjBwcmluY2lwYWx8ZW58MHx8fHwxNzcyNTIxNDUxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "female principal"
     },
     {
-      "id": "doctor-1",
-      "description": "Portrait of Dr. Evelyn Reed",
-      "imageUrl": "https://images.unsplash.com/photo-1612349316228-5942a9b489c2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxkb2N0b3IlMjBwb3J0cmFpdHxlbnwwfHx8fDE3NzI0Nzg1NTl8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "doctor portrait"
+      "id": "teacher-1",
+      "description": "Potret seorang guru pria",
+      "imageUrl": "https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxtYWxlJTIwdGVhY2hlcnxlbnwwfHx8fDE3NzI1MjE0NzV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "male teacher"
     },
     {
-      "id": "doctor-2",
-      "description": "Portrait of Dr. Marcus Chen",
-      "imageUrl": "https://images.unsplash.com/photo-1758691463384-771db2f192b3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxkb2N0b3IlMjBzbWlsaW5nfGVufDB8fHx8MTc3MjQ1NDgyNHww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "doctor smiling"
+      "id": "teacher-2",
+      "description": "Potret seorang guru wanita sedang tersenyum",
+      "imageUrl": "https://images.unsplash.com/photo-1544717297-fa95b6ee8643?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxmZW1hbGUlMjB0ZWFjaGVyJTIwc21pbGluZ3xlbnwwfHx8fDE3NzI1MjE0OTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "female teacher"
     },
     {
-      "id": "doctor-3",
-      "description": "Portrait of Dr. Sofia Garcia",
-      "imageUrl": "https://images.unsplash.com/photo-1638202993928-7267aad84c31?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxmZW1hbGUlMjBkb2N0b3J8ZW58MHx8fHwxNzcyNTE4NzEzfDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "female doctor"
+      "id": "teacher-3",
+      "description": "Potret seorang guru wanita di perpustakaan",
+      "imageUrl": "https://images.unsplash.com/photo-1529068755536-a5ade0dcb4e8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxmZW1hbGUlMjB0ZWFjaGVyfGVufDB8fHx8MTc3MjUyMTUyNnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "teacher library"
     },
     {
-      "id": "doctor-4",
-      "description": "Portrait of Dr. Ben Carter",
-      "imageUrl": "https://images.unsplash.com/photo-1609743522471-83c84ce23e32?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8bWFsZSUyMGRvY3RvcnxlbnwwfHx8fDE3NzI1MTg4NjJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "male doctor"
+      "id": "teacher-4",
+      "description": "Potret seorang guru pria di depan kelas",
+      "imageUrl": "https://images.unsplash.com/photo-1590664213192-a128209918ec?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxtYWxlJTIwdGVhY2hlcnxlbnwwfHx8fDE3NzI1MjE0NzV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "teacher classroom"
     },
     {
       "id": "news-1",
-      "description": "A modern operating room",
-      "imageUrl": "https://images.unsplash.com/photo-1640876777012-bdb00a6323e2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxvcGVyYXRpbmclMjByb29tfGVufDB8fHx8MTc3MjUxOTQxMHww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "operating room"
+      "description": "Siswa merayakan kelulusan",
+      "imageUrl": "https://images.unsplash.com/photo-1523050854058-8df90110c9f1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxzY2hvb2wlMjBldmVudHxlbnwwfHx8fDE3NzI1MjE1NTB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "school event"
     },
     {
       "id": "news-2",
-      "description": "A person using a laptop for telehealth",
-      "imageUrl": "https://images.unsplash.com/photo-1653212883766-132e1977a4b1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHx0ZWxlaGVhbHRofGVufDB8fHx8MTc3MjUxOTQxMHww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "telehealth"
+      "description": "Siswa berjalan di lorong sekolah",
+      "imageUrl": "https://images.unsplash.com/photo-1541339907198-e08756dedf3f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxzdHVkZW50c3xlbnwwfHx8fDE3NzI1MjE1NzR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "students"
     },
     {
       "id": "news-3",
-      "description": "A scientist looking through a microscope",
-      "imageUrl": "https://images.unsplash.com/photo-1579165466741-7f35e4755660?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8bWVkaWNhbCUyMHJlc2VhcmNofGVufDB8fHx8MTc3MjUxOTQxMHww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "medical research"
+      "description": "Siswa belajar bersama di perpustakaan",
+      "imageUrl": "https://images.unsplash.com/photo-1531482615713-2c65799b4c41?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxzdHVkZW50cyUyMGxlYXJuaW5nfGVufDB8fHx8MTc3MjUyMTU5Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "students learning"
     }
   ]
 }
